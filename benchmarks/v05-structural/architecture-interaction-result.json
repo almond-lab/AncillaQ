@@ -1,0 +1,66 @@
+{
+  "source_sha256": "d621d78e9593b9040b6a1f4700e8aec900f3963012c79c01ab9d6af5c66e33b9",
+  "generator": "ancillaq search",
+  "installed_wheel_sha256": "bd1f96b0e42916d4e9e0ba4531a902742aa781fc74580a156f2297d22c5c6cdc",
+  "supplied_objective": "Q*toffoli",
+  "contract": {
+    "clean_inputs": [
+      8,
+      9,
+      10
+    ],
+    "internal_bits": [],
+    "public_wires": "every other physical wire, fixed indices",
+    "outputs": "all physical outputs and exact sign equal to supplied baseline; only proved restored clean wires may leave the layout",
+    "measurement_scope": "branch-preserving or proved outcome-independent basis/sign maps; only explicitly private or fresh compiler bits may be omitted; not generic channel equivalence"
+  },
+  "baseline_cost": 264.0,
+  "selected_cost": 77.0,
+  "architecture_trials": [
+    {
+      "parent": "d621d78e9593b9040b6a1f4700e8aec900f3963012c79c01ab9d6af5c66e33b9",
+      "proposed_attempts": 2124,
+      "unique_formulations": 1024,
+      "unique_representations": 306,
+      "unique_product_graphs": 1024,
+      "not_lowerable": 988,
+      "selected_finalists": 24,
+      "lowered": 24,
+      "verified": 24,
+      "native_improvements": 24,
+      "categories": {
+        "identity": 7,
+        "input_only": 193,
+        "output_only": 124,
+        "joint": 700
+      },
+      "stopped_reason": "architecture_hypothesis_budget"
+    }
+  ],
+  "distinct_cheaper_designs": 17,
+  "distinct_paid_function_sets": 13,
+  "outside_classification": 0,
+  "pareto": [
+    {
+      "Q": 11,
+      "toffoli": 7,
+      "t": 0,
+      "rotations": 0,
+      "instructions": 28,
+      "reaction_depth": 2
+    }
+  ],
+  "winner_sha256": "c82dfa54fa18dadb0ec45c222eb35e4d23b4330948efa47fcb33275737d58033",
+  "methods": {
+    "joint_architecture_change": 17
+  },
+  "architecture_identity_control": {
+    "status": "verified",
+    "cost": 99.0,
+    "source_cost": 264.0,
+    "best_verified_identity_cost": 99.0,
+    "verified_identity_count": 1,
+    "same_factor_order_limit": 8
+  },
+  "scope": "development example with known shared structure; 11 wires, four data inputs and four arbitrary dirty targets; no historical host evaluation"
+}

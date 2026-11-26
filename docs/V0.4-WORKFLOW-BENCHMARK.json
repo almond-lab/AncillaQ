@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "python": "3.14.8",
+  "platform": "Linux-7.3.0-1003-gcp-x86_64-with-glibc2.44",
+  "settings": 20,
+  "workers": 2,
+  "actual_offline_sandbox": true,
+  "sequential_seconds": 6.09679507301189,
+  "declared_sweep_seconds": 4.103426595916972,
+  "identical_outcomes": true,
+  "accepted": 18,
+  "rejected": 2,
+  "other_statuses": [],
+  "resumed_seconds": 0.9599205430131406,
+  "accepted_results_reused": 18,
+  "report_packet_seconds": 0.12907049409113824,
+  "report": "f958621091fd4d6c0b91ae9195ab4f1626d41a1309c4c9ce15b34bf80284aa68",
+  "packet": "f9205315761d19b626a294e388ed80a7552e83f50b6f6170dc16a83220f441d9",
+  "genericity_fixtures": [
+    {
+      "manifest": "circuit.json",
+      "seconds": 0.2850837861187756,
+      "experiment": "3ece9990e47b824ea8df4b0d03732395c697bce2312bf03eb0c3cbf12945058a",
+      "result": "773a4b17a21de774a4b26e0b1111fd928f1153672a132951687e4a1ff85e5639",
+      "status": "accepted_by_verifier",
+      "verified_cost": {
+        "value": 9.0,
+        "expression": "ceil(gates / 4) * 4 + wires",
+        "unit": "reference_units",
+        "evidence_kind": "verified",
+        "inputs": {
+          "wires": 5,
+          "gates": 4
+        },
+        "resource_selectors": {
+          "gates": "resources.gates",
+          "wires": "resources.wires"
+        },
+        "verifier_identity": "a7635a6587bca64d6d3c77d1e3ab7d33af73ac50124f486bcb0571a1c34e1f7f",
+        "verification": "independent_verifier_resources"
+      }
+    },
+    {
+      "manifest": "words.json",
+      "seconds": 0.29778173891827464,
+      "experiment": "b93cd3138fc20571f17297c537e98ee9d81021c3dd82afe59cd75bf654a18fd1",
+      "result": "c235c279f59697a6c7b7a9977c1d8d4a9378e7dc1660c97a4d15aadb87f13aaf",
+      "status": "accepted_by_verifier",
+      "verified_cost": {
+        "value": 30.0,
+        "expression": "tokens + vocabulary",
+        "unit": "reference_operations",
+        "evidence_kind": "verified",
+        "inputs": {
+          "vocabulary": 14,
+          "tokens": 16
+        },
+        "resource_selectors": {
+          "tokens": "resources.tokens",
+          "vocabulary": "resources.vocabulary"
+        },
+        "verifier_identity": "969f14bdfad427c0d5e31e1b2191221c46ada721d172cc07b5ab8a747666eecc",
+        "verification": "independent_verifier_resources"
+      }
+    }
+  ],
+  "controller_calls": {
+    "sequential_runs": 20,
+    "declared_sweep_create_and_run": 2,
+    "evidence": "counted orchestration calls, not measured human interventions"
+  },
+  "scope": "Small reference pipelines. This measures launch/retention overhead and bounded concurrency, not human time saved, full circuit throughput, or production optimization gain.",
+  "validation_load": "Final immutable-publication fix; validation subprocesses completed; shared host without exclusive CPU reservation",
+  "onboarding_scope": "Installed environment; no timed human onboarding study"
+}

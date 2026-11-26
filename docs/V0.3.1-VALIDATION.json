@@ -1,0 +1,53 @@
+{
+  "version": "0.3.1",
+  "validated_at_utc": "2026-11-17 10:40:31 UTC",
+  "full_suite": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 583,
+    "failed": 0,
+    "seconds": 70.19
+  },
+  "offline_sandbox": {
+    "passed": 3,
+    "seconds": 7.87,
+    "scope": "Separate real Bubblewrap checks selected by ANCILLAQ_REAL_SANDBOX=1 for virtualenv identity, binary bundle ingest/replay and config-only full pipeline; ordinary suite uses test transports where declared"
+  },
+  "agent_skill": "quick_validate.py passed",
+  "independent_review": {
+    "lookup": {
+      "regression_tests_passed": 17,
+      "additional_random_circuits": 60,
+      "native_assignments_per_random_circuit": 128,
+      "scope": "Quadratic/cubic outputs with dirty-output dependencies and helper restoration; fixed regressions also force every formal HMR outcome and classical input"
+    },
+    "local_proofs": {
+      "regression_tests_passed": 8,
+      "additional_differential_cases": 2000,
+      "locally_accepted": 658,
+      "false_positives_against_whole_artifact_semantics": 0
+    }
+  },
+  "real_loader": {
+    "source_sha256": "06a64018000361fdf1e9cb672131a8766ef8b5f3d366ba0e2ae8ad13a8c41944",
+    "verifier_sha256": "fc027b52fdcebe14404f403a089122485d097ed65d03e6d989623d620b1ab68c",
+    "qubits": 128,
+    "native_instructions": 42153,
+    "canonical_instructions_including_metadata": 42210,
+    "ccx": 283,
+    "reset_proofs": 80,
+    "discovery_window": 64,
+    "discovery_seconds": 4.289,
+    "exact_local_instruction_coverage": 1.0,
+    "exact_local_paid_coverage": 1.0,
+    "construction_seconds": 14.1934675979428,
+    "construction_cubic_plans": 4,
+    "construction_improved": false,
+    "scope": "Declared zero/restored scratch q51..q127 from the host loader contract. Coverage is bounded local exact analysis, not whole-loader architectural recovery. Cubic coefficient-verified plans are all more expensive; two exceed emission budget. Original retained. Private circuit bytes are not packaged."
+  },
+  "large_file_scope": "200002-instruction identity-edit regression checks a two-instruction changed neighborhood. Native parsing, alignment and retained snapshots still process whole files; no 51-million-instruction runtime or memory claim.",
+  "issue_fixes": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 51],
+  "research_issues_still_open": [9, 10, 19, 48, 49, 50],
+  "competition_gain_claimed": false,
+  "external_submission": false,
+  "v04_plan": "V0.4-PLAN.md is a proposed roadmap, not implemented v0.4 functionality"
+}

@@ -1,0 +1,23 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: python -m pip install -e '.[test]'
+      - run: python -m pytest -q
+      - run: python -m pip install build
+      - run: python -m build
+      - run: python -m pip install --force-reinstall --no-deps dist/*.whl
+      - name: Installed wheel smoke test
+        working-directory: /tmp
+        run: |
+          python -c "import ancillaq, importlib.metadata; assert importlib.metadata.version('ancillaq') == ancillaq.__version__ == '1.0.0'; from ancillaq import Bundle, ProbabilityPolicy, OperationStream, restructure_file, ConstructorRegistry, Session, KmbTape, BoundarySlider, GaugeSweep, CircuitAwareRounder, CompensatedTruncator, ClassicalProgram, ProjectiveGF2k, GramTensorWeightSolver, LowRankResidualTracker, RotationPruningGate, ArithmeticTaperGate, ConditionBitTracer, BijectiveTransformGatekeeper, BatchSizeOptimizer, CurveRankBound, CentroidDissector, DicksonCCZReducer, SharedOperandLeftoverBound, SpookyPebbleUndoAdder, TableTensor, inspect_table, SelectiveChainUnlocker, AutoSplitDispatcher, LinearMatroidParityPlanner, B23PlaneAnnealer, CostLedger, ExpensiveHMRProfiler, SprintRunner; from ancillaq.experiments import create_experiment, run_sweep; from ancillaq.experiment_policy import ScreeningPolicy, ContinuationPolicy; from ancillaq.research_ladder import default_research_ladder"
+          ancillaq --help
+          python -m ancillaq --help
+          ancillaq benchmark-latency --ops 50000
+          ancillaq curve-bound --field-bits 12

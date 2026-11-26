@@ -1,0 +1,874 @@
+{
+  "manifest": {
+    "label": "immutable-wide-wheel-cli-default",
+    "package": "/tmp/ancillaq-yield-snapshot-first-installed/ancillaq",
+    "code": {
+      "sha256": "06bb4e4b1df4faae2344d28996e4d8a04e8c98f47b027677a833496c60ebb01a",
+      "files": {
+        "__init__.py": "d8daf0b8fc5265804d5729e50d9a1b6e5cdeb45341ae1edabb9ac06f307dbbf5",
+        "__main__.py": "57224c899e9a2b143b8a69a2c2724b8b18e12a8f988e6e8620930ff979ff5331",
+        "acceptance.py": "c3fdf22443d066dd50244807c5058b19e94fb91cff7b7bf22374d20f55fdea43",
+        "accounting.py": "aa9d40906d762085df2c437416e890ef975ca73ad2dedfc6b83d2076d921646b",
+        "algebraic_synthesis.py": "ee064df22e2ff616ee143310242693872ca63df59eb087c6123ce3b1d41ace2b",
+        "architecture_portfolio.py": "08059ef18b42f2dbd652bb45be827303a9c35cb873036e7366be8b02b970031e",
+        "artifacts.py": "d8f56ca3b645f54fd2256d0726d72a4e6f294044f885bdbaca5cdf53bf3a96f5",
+        "blocks.py": "6d10e59eab00bd31afed519135371a4ce360d875e321be4a04839ee3c0787697",
+        "boolean_synthesis.py": "8c182cdb6bfb0ba7edf657ff0b57c106861fb3ef4995dd802bc7874bd20fbe84",
+        "boundary_observations.py": "a64e4a38c23e96978abc7db44cdd6d88e367ec399700dfde5ef836c328de30e0",
+        "bundle.py": "887cf68778bb8044bd88b1ff7361f5e0323c4624a88bf11e5a3fb0ab130e2cb8",
+        "callbacks.py": "bc7a94aa801bbb88f04722beb23a5bc7da63a861405fc18ddcd27a6ec70670db",
+        "candidate_search.py": "ba2989d7554b38329721e908b5cc3e0912742cd36d8340eab4bc5ba191e93571",
+        "circuit_tape.py": "f4accf25d6108dc2004418b6efb5a48121b8574311888fdaa18c7d3f67830d13",
+        "cli.py": "626fd0cf231e7e46bd7c679811e80a5fe37e1d13b3a2d9f2dc815c2e5cfaed60",
+        "component_lab.py": "49336e17d4ce8be6f5c10e0eafbfd520df01d471c79dab2f4a6960dd625ba4cb",
+        "cost.py": "56aa40d278a5146ba8567c1a2e15e751addf3844726dc7b589279d9c29f0c1d9",
+        "declarative.py": "ee9329012564e53acfe86332ad8970844caac1fa279bcb52987243520e41d2ec",
+        "demo.py": "b7ef2818401bd9d1b4809408e2bc334e39aef9bf5173e6a1db5a3a7867530dbd",
+        "discovery.py": "718e58631656278b0bb804714555c3f82322a8076971c3501dcb8f2efbac9dd1",
+        "discovery_yield.py": "2166307fc6608d1a3c622412d020b5168f77cc9ea82662f00958437e31845c91",
+        "domains.py": "9ef115db06b9f53246ea325dbc77bed5da5851172a2a02a47725d4995fb5f210",
+        "engine.py": "62e6747e8093711caedf0c84dea87fb83f5d16fba3e21304648434d7e7b66304",
+        "episode_search.py": "c92dfb041b1443fd3f62b31281ce51815ac8426fb2079d3e99d143638f9c64ee",
+        "experiment_board.py": "b4689d6b74cc987a28d56f0cc711b7c72375036e360121a5d6c5a38275fbf7d5",
+        "experiment_cli.py": "837cb837345ab962363e21338880924677c19cb19601506bae0c701aa5e0a547",
+        "experiment_comparisons.py": "77d7924a0952c1d0aa45e68c5871393873274a83019169fe34ac078641aedc77",
+        "experiment_observations.py": "8121eaaca318fe986e1491f50c56ef23b5544a2b3fb40a900d8b64e7a86cae4e",
+        "experiment_policy.py": "768d348f6efc224e5d71f5d3f2cd492b53e9bbc2327a55960f7aaabbee57232b",
+        "experiment_reports.py": "5b8d1fbe4b4bccbfe2c1aaa1cffdf55a32e9f027a831683812fff028dda4bea6",
+        "experiments.py": "c6c869341502dce8161a8aa878284a79bf52524ac3b0061de0ba8e95ecbf3611",
+        "factored.py": "baf6d482f51a8a1d1216c23cbfbafc84e1d10ec0246968ddd07eabf8e4f24cef",
+        "factored_semantic.py": "2b15259324c607b7b7721e93f0c736beb2d2b3164c10cc942fbba972d248928e",
+        "file_optimizer.py": "73e600c2518f5e7120b28f7fcf266738befb61febd4a7c3611e4702cd1619928",
+        "file_profile.py": "730fc9cf207ca1b6e27ffd9bca096fe950a896417d9f4fb13ac5e64b49f6a4ed",
+        "file_workflow.py": "d913ad06fed97695c20fce21c468e8357874590995bbd9bfae556284e796c5d9",
+        "floors.py": "8b65f9da7e69683dff9706b637e93dd407ef8ad9280b7be69e655016ec0908b9",
+        "frontends.py": "0fcb46fabc26b3fff9a46ff06252096539cc6c38895eda15debc58166815f29d",
+        "functional_decomposition.py": "3ac2fa42332571036ad0f5e2fcb4f47bacc0650860aeb37dc433f6179d5d36bb",
+        "inference.py": "df9d82725e23a2c0398394b323827d08b7fe9a20b247506f15af5253c4158bd8",
+        "kickmix.py": "26e104d3d58a2c8f18c4261451ba663d0719bac1f6a6b860abfa3f865410b9c0",
+        "lab.py": "b142069d1b5bc16c60a2866e69acc69f1e1a22461e97c1336ebcf3178f10fd8c",
+        "lab_program.py": "77d8882e13306b9981f6d9842b1ae591dccf02236b29eae97608c32fb114f7ea",
+        "lab_symbolic.py": "90d6d055327e8b254f2c7167e6d278818f844f251821897ea4ccd4b324c0b01e",
+        "lookup.py": "6d17a8a83facd2746a9bac8763a8b241e5ebc70055b499509159ebf1ff5831d3",
+        "measured_boolean_synthesis.py": "ec90f2bd3b5482adea52c3c6fa0e7001779fde8c71d95d1e800464248a8ec481",
+        "measurement_equivalence.py": "5496609020f3d10d2173530d6117e25cf999e03b1601f5c06aeb2389179e431d",
+        "memory.py": "80ac287b4041d06fc59ecf3825255a439d1a713aa17c7f6d5a1f6dd2b3e2d057",
+        "mixed_observable.py": "3f01dd0b5851f100959081facda093d05d4a4778dd400dc4d70666ca3c5aeb7c",
+        "model.py": "168b2e3baab4cce4b353f26d286fd1227242031719e64c84988e0ec3cd657e63",
+        "numeric.py": "44e3dc8de973757dc5e89fff95922743d760e8f59fdf1ed20aff87858c03f12e",
+        "numeric_candidates.py": "723c3999074e1818df08e8ddbf020c336cf3ce0b03b5270cf62fd00497feb14f",
+        "numeric_jobs.py": "40c557ed08766fd5b1808da3ea732459f42e08c2b3f8e3090587bd2485ab990a",
+        "numeric_models.py": "48c24833a292fd804d21c708b760d4775cb3d7f9abc2e7cf038df1fce3acef2b",
+        "observable_search.py": "6068a9e4f3b74560b0aa48330e07a76b51f63631e41517b9f57432d1a0fc0157",
+        "output_basis_search.py": "b3d85aed440c666563a8f4204a215eaac63fedcf84a08984f0c06d6cfe492ef6",
+        "pebbling.py": "83477bd2c037a3ed5d8b216296a8d2f046ce86a10cfa4f00c1052a712a200cda",
+        "probability.py": "cb91fde7925824d1db47e74af05f173c1e506d022d09d27c45d36b2311183974",
+        "project.py": "70dbf11ae6e5cd444dad90a2b437e5619254a1d6ed21dc48eac3b03f8f97894c",
+        "protocols.py": "ec95195a8639433b89670f5d2cc8810dbae6ffe02241f4ed5e1295940fd68645",
+        "queries.py": "bc52925aacda9439648f62ed7fdf6ea0d36c59419561a5dc55126ee8068b704a",
+        "region_evidence.py": "0253cca7f1130b758230c4d5502af9c63ad406e5236d075bb0a22188e2133eb1",
+        "reports.py": "6652b2df08c7e16ae19a4e61d2095027ee1f4251d9f8f9268ed190659a749ceb",
+        "representation_synthesis.py": "653611da9848b07f6d5b51926be4e5e35eaf77648955492bef8227104a33cfa2",
+        "research.py": "fe98677869015f3ee65a131c4d2335cd5259830ba9c64b93c8115a99c4568907",
+        "research_ladder.py": "be55a1b37932851531269d1cfdb59b0639c04108129a964dd515f3e4b616ef03",
+        "restructure.py": "38866e16240772d5200a1fbb10b63f9cbfd521f69e61974678a8dbc8935b41ab",
+        "sandbox.py": "e207fd596c6536c02f58f3f138cd54c9f4028ab1ec3e4d47913d02e80f0c7055",
+        "scheduled_boolean_synthesis.py": "3abb6226e4e8fafc7b2a4f3b1f0317e2b1b1748f94662a2903e6749898ee8c81",
+        "screening_evidence.py": "4bd944fe62ac6087b0bb53a1346826c4a4738751c384a509607c44601c4e1860",
+        "search_screen.py": "d76985eb3a4dca31c259d1335003aef6e636a61be13c96e3d6d14c5379d7d085",
+        "search_worker.py": "821a2c77496f270aa6cf0136e8213a87de16c20a11e3eacfee418ceecae2c600",
+        "semantic.py": "d6718172c962dc76026f6cc54b6daabe604bed94fe3505f4d3ebc61017127f4c",
+        "store.py": "4c2065b8c97bbc6b8546415dac993de09fc1197ae9c5776008054669839a73d5",
+        "streaming.py": "a1b0ee25124d13d415d7490360dae8e646e306030568152b4b8854ed444621fa",
+        "supervision.py": "ae18e406adaa42a6bbae3a7d83b27ac77bf4a8a79be0482e563cb6f58b6f8e9e",
+        "symbolic_boolean_graph.py": "2444035bad82ff88babdda542473d25c3286772c6d01078aedd3f91fa20b4c72",
+        "tensor.py": "6833d1b939cc9d07109d8c6caabd2c3344e7bf1e10f2708d025c3e31b1e9ec17",
+        "trace.py": "f03820931815be5ed6c4a66a7bbe8e263742b14cccb89170f48ae7d54c2f1e3d"
+      }
+    },
+    "fixture_binding": "55cece6ecc391ed127d3f9fac576a58e813a12931893b1fff15855b3f4c2c749",
+    "contract": {
+      "generator_seed": 260493,
+      "generator_sha256": "4bd1f71ac42d69de97e78a00c1c83b98dd823b67afd6232cd229361951e49633",
+      "fixtures_sha256": "55cece6ecc391ed127d3f9fac576a58e813a12931893b1fff15855b3f4c2c749",
+      "fixture_count": 3,
+      "frozen_before_first_search": true,
+      "no_replacement_or_region_supplied": true,
+      "provenance": "Fresh review-agent compositions and a duplicate-materialization canary, frozen before seeing any wide-portfolio candidate. Earlier suites were already exposed; these exact bytes were not supplied to implementers.",
+      "objective": "Q*toffoli",
+      "budgets": {
+        "rounds": 1,
+        "beam": 4,
+        "max_candidates": 12,
+        "max_operations": 128,
+        "max_variables": 32,
+        "max_terms": 65536,
+        "max_product_terms": 65536
+      },
+      "fixture_timeout_seconds": 45,
+      "native_case_cap": 65536,
+      "source_hashes": {
+        "selector_shared_consumer": "95dc06c1803e50b9cb33d59ca7245e89512d16a2abca5b19f35fb2d0de798331",
+        "selector_dirty_observable": "c891758488ebe3d955777d0b5048a5c47f2236f75f622ff2631fbd6d7340761c",
+        "alias_multiplicity_canary": "63fcea7eee4b17c318e754659920fa05dd9d490a19884f46919d4c97311a6253"
+      }
+    },
+    "runner_sha256": "8b24b6feffbcf1d1f987fad2972b75b5e8e4efa8c444198a4ec932787312b1fa",
+    "oracle_sha256": "00fed8bd7c0945925b6b252241b769a343c466a6445992a8672d3f0c683fb163",
+    "mode": "ordinary CLI search defaults with common explicitly frozen source/semantic budgets",
+    "no_supplied_region_or_replacement": true,
+    "no_custom_constructor_implementation": true,
+    "oracle_selfcheck": {
+      "repaired": true,
+      "missing_repair": false,
+      "wrong_classical": false
+    }
+  },
+  "results": [
+    {
+      "name": "selector_shared_consumer",
+      "family": "selector_cross_output_composition",
+      "role": "opportunity",
+      "status": "verified_improvement",
+      "source_sha256": "95dc06c1803e50b9cb33d59ca7245e89512d16a2abca5b19f35fb2d0de798331",
+      "candidate_sha256": "ae7865ca0bf2ebb00a4596e7c7d7c0aa3adfe13013568add17a130b0d6eb50de",
+      "before_cost": 156,
+      "after_cost": 70,
+      "selected_mechanism": "measurement_debt_lowering",
+      "private_bits": [
+        0,
+        1,
+        2
+      ],
+      "independent_native_check": {
+        "scope": "all physical public quantum inputs, all initial classical bits, every HMR/R outcome",
+        "quantum_input_bits": 7,
+        "classical_input_bits": 3,
+        "formal_outcome_bits": 3,
+        "total_cases": 8192,
+        "primitive_adapter": "native HMR/R plus exact local outcome/sign forcing",
+        "introduced_bits_initial_values": "also exhaustively arbitrary",
+        "equivalent": true,
+        "status": "exhaustive_equal"
+      },
+      "physical_layout_checked": true,
+      "retained_states": 30,
+      "reported_discovery_yield": {
+        "unique_verified_cheaper_native_designs": 28,
+        "qualification_family_count": 2,
+        "unique_resource_points": 22,
+        "pareto_resource_points": [
+          {
+            "Q": 9,
+            "toffoli": 8,
+            "t": 0,
+            "rotations": 0,
+            "instructions": 20,
+            "reaction_depth": 2
+          },
+          {
+            "Q": 10,
+            "toffoli": 7,
+            "t": 0,
+            "rotations": 0,
+            "instructions": 25,
+            "reaction_depth": 2
+          },
+          {
+            "Q": 10,
+            "toffoli": 10,
+            "t": 0,
+            "rotations": 0,
+            "instructions": 19,
+            "reaction_depth": 2
+          }
+        ],
+        "distinct_costs": [
+          70.0,
+          72.0,
+          90.0,
+          100.0,
+          110.0,
+          121.0,
+          132.0
+        ],
+        "distinct_nonlinear_function_sets": 21,
+        "designs_outside_nonlinear_classification": 1,
+        "nonlinear_class_scope": "sets of exact paid product/sign functions in public inputs, ignoring clean wire placement, order and repeated uses; bounded to supported unmeasured circuits, 10 active public inputs and 512 operations",
+        "designs_by_qualification": {
+          "joint_architecture_change": 10,
+          "removed_materialization_bank": 18
+        },
+        "designs": [
+          {
+            "id": "ae7865ca0bf2ebb00a4596e7c7d7c0aa3adfe13013568add17a130b0d6eb50de",
+            "cost": 70.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": null
+          },
+          {
+            "id": "078c1605407e33608e16bee64f777931942a0881e7190260eb0794db1b286259",
+            "cost": 72.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "a6d023c938a5fec437782794c2ad63510e95196cb0da731bd698e4cb53d512b1"
+          },
+          {
+            "id": "43893a6cb5bcbedae8c6adf169aef740cfcb21cda90cd1a5ccc31ad647df0476",
+            "cost": 72.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "9464e31c17999d79b8f3dce6ff2ca6b55e918b7e40fe057f87b0f13f6b3d62a9"
+          },
+          {
+            "id": "200362b3384dfd0ef3c74d3db7c2794fe0f529dc16a3ee23ece448dbdb89d134",
+            "cost": 90.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "85b4d90f5014a2580ebb7836bfc79090df4091f752fb185114d7e58daa0badbe"
+          },
+          {
+            "id": "20b84b69620a3efe3b1281bbeaaf54780f78f629efd602a1852fbeca7afa58a7",
+            "cost": 90.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "cb3452ee31770c61ffc433f5c01c4b5115af16f8e414c371a4b7070f626f5cbf"
+          },
+          {
+            "id": "39735b18f2dc2a2aae395177d7fb15613523a4f0b0a288499756fef0b45e35b7",
+            "cost": 90.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "a4587c7a5ba99dfdc8a60fd9f8eaf1fabfb8709579c35a90619d8df2a2c524eb"
+          },
+          {
+            "id": "5b5349b63daa2ee20f6e82213e78e209a8f682a1d11d98a87597439de12cabc3",
+            "cost": 90.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "cb002e80cc8a9a86eebd6cd087bf1456d3fab5860c6bcf5f79f49abb1a181b45"
+          },
+          {
+            "id": "5c5f469b820c03c795bda24aaf6e2004c66017e316b06650f3497cf625dd4d2c",
+            "cost": 90.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "404cd8dc4236e954ef3bf96a832eb59bfd3c7d3423ecfefe39373d7ee79e29bc"
+          },
+          {
+            "id": "719aad3d57c39eefa342701bcdac8e79e3151426cf2a4ab034419bcdca5363e2",
+            "cost": 90.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "404cd8dc4236e954ef3bf96a832eb59bfd3c7d3423ecfefe39373d7ee79e29bc"
+          },
+          {
+            "id": "7833ae5b04a29d39ed34e1967134c3afde90c469a6dd80ba6f0cb8b85a6bc508",
+            "cost": 90.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "83496de031a5db3879b92930f2bb62583bf83e6144e6ff295f60faf1ed2fc466"
+          },
+          {
+            "id": "783def807e672432a5e8a28c584eeba8550bb623a617291c2b7f27a0c7c5e8e9",
+            "cost": 90.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "f2e2ff2caa41c4b1290d4839ab52e8d304d8a4ad35512dcc747ea7d64845d458"
+          },
+          {
+            "id": "78d6f15c35ac2f2275efbe2955d428339cd5daaf98c80b862ce4c2cef7f6d34f",
+            "cost": 90.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "cb002e80cc8a9a86eebd6cd087bf1456d3fab5860c6bcf5f79f49abb1a181b45"
+          },
+          {
+            "id": "b583ce0c683f09d98e7952a1465be9ea61ed18bc8e3f18b11a5cb1631fb8837f",
+            "cost": 90.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "404cd8dc4236e954ef3bf96a832eb59bfd3c7d3423ecfefe39373d7ee79e29bc"
+          },
+          {
+            "id": "b87a9b952ae429d594412d04672a59951f1f76c811b9cd341224f5323c0190a4",
+            "cost": 90.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "cb002e80cc8a9a86eebd6cd087bf1456d3fab5860c6bcf5f79f49abb1a181b45"
+          },
+          {
+            "id": "dee835ba1d8f109fd63ed96fc02df960e9c9bac9f18cec219afa263a9e32dd42",
+            "cost": 90.0,
+            "qualifications": [
+              "joint_architecture_change"
+            ],
+            "nonlinear_function_class": "85b4d90f5014a2580ebb7836bfc79090df4091f752fb185114d7e58daa0badbe"
+          },
+          {
+            "id": "1a27ffc7c8b5c12c67745c6152294b573638cd88fd50fa94303b34c153d403cf",
+            "cost": 100.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "c286794678f64a73f1edc17da09c31ce0cd8538a4d007d5acf2db0fc29cc51da"
+          },
+          {
+            "id": "3a29f626001372b6184d35eadecdd1a1092c1cdacfc3b49d31e7327c7f49c08d",
+            "cost": 100.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "160c31a84af4c0a482816a870238ff76e09beecbf65445d8272cda33c9c0ffe7"
+          },
+          {
+            "id": "4e9947433a50e7837a32c90f239f5588f9d14e89da092183a143de36ea385b21",
+            "cost": 100.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "274495ce84fe5830863baf1bcc475d075df167709d2cc310d991c8badfcca45e"
+          },
+          {
+            "id": "74098dbef628e4eea8b1bfa52af936f2e125ef3224840529631b1388793ae760",
+            "cost": 100.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "c286794678f64a73f1edc17da09c31ce0cd8538a4d007d5acf2db0fc29cc51da"
+          },
+          {
+            "id": "7bf14ac2e30311708a05241f97fbf4213675c22753db4f34e2f79139112aa2bd",
+            "cost": 100.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "d00b5714374cb08fc97c8dcd890ccdc711b2b4b35014b199ea6b266de5104e20"
+          },
+          {
+            "id": "d7ae4c95b511cf3b0b1e912cc4951860e6dd69508c454f52ae96122aedeb613f",
+            "cost": 100.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "b8e0cdfc9abff187fffd22c677a40208ed2f6c1c0fdfc654a1b97b86780029a2"
+          },
+          {
+            "id": "da13dcab9c5fdb9ac8cc2338d9d8d21dbfef2b72a21c164447a43bc210c7f056",
+            "cost": 100.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "45a5b6fde9147cda99efb8ba14c32aa81f900a42a5f4b779c681235d25bd10b1"
+          },
+          {
+            "id": "ec622dfaa126298a6124f552d9a657cb8a6da41dd3c5aeebdda846e16928d4b3",
+            "cost": 110.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "522c8e172166b0f89bcff7ccd33bb247d0c888c248410c5644702807fc8026d9"
+          },
+          {
+            "id": "04546780b1c41c6066e4a81b60f3c391ecd2ffba4805e59d4e36a1e75420dfc8",
+            "cost": 121.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "c931fecc6c7a53419c2f5a1d96f528f37c50f1ad11eb63c635e79c1dcf7aac89"
+          },
+          {
+            "id": "095cb1bd361ef0cd53f7ccf72756f4af9be2d86312d871c2065e07808521a970",
+            "cost": 121.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "53773e03007e532157301ad37766876fac5eec59f665910dfaf4579f8b5c20c0"
+          },
+          {
+            "id": "673d30c9eceefa2e55b6067c2abb5ec41bc80a31413205d4c373f7f6e9206ab9",
+            "cost": 121.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "ee44daaea1938f277c29f9943d6d74869589330494a1c6537fa1523487cda701"
+          },
+          {
+            "id": "5f54d491ab2d9a16654c271d8d51c4db8723c1039e4e4f1fe130c09203a1ed48",
+            "cost": 132.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "7bdd3454e72987a82f4a96e3138abc16c2801d7402fdb5eb350ad2dfe86c5161"
+          },
+          {
+            "id": "d5e7e00b0eaa65df5bfb708bdf2ec2f28b7476fa7b24ce72bff279c7e0001d47",
+            "cost": 132.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "37fc2c9a4fddc65a0c36d1140dd94e5162017ba8272250c458855dc83a25787e"
+          }
+        ],
+        "scope": "supplied objective and boundary; native bytes modulo display metadata and fresh private-bit naming; equivalent schedules may remain different designs",
+        "extra_finalists_checked": 24,
+        "max_extra_finalists": 24,
+        "goal": "discoveries",
+        "max_architectures_per_portfolio": 1024,
+        "architecture_trials": [
+          {
+            "parent": "da529ddfedf10199af62ddd7af3ae227965ad758c61f1d26e8f6d6826892aaf4",
+            "proposed_attempts": 565,
+            "unique_formulations": 530,
+            "unique_representations": 72,
+            "unique_product_graphs": 530,
+            "not_lowerable": 12,
+            "selected_finalists": 24,
+            "lowered": 24,
+            "verified": 24,
+            "native_improvements": 22,
+            "categories": {
+              "identity": 6,
+              "input_only": 180,
+              "output_only": 38,
+              "joint": 306
+            },
+            "stopped_reason": "algebraic_factor_time_budget"
+          }
+        ]
+      },
+      "search_control": {
+        "fast": true,
+        "screened": [
+          {
+            "parent": "da529ddfedf10199af62ddd7af3ae227965ad758c61f1d26e8f6d6826892aaf4",
+            "round": 0,
+            "mechanism": "joint_storage_recomputation",
+            "reason": "no exact product graph to schedule"
+          },
+          {
+            "parent": "da529ddfedf10199af62ddd7af3ae227965ad758c61f1d26e8f6d6826892aaf4",
+            "round": 0,
+            "mechanism": "factored_observable_search",
+            "reason": "requires a nonzero sign with all values restored"
+          },
+          {
+            "parent": "da529ddfedf10199af62ddd7af3ae227965ad758c61f1d26e8f6d6826892aaf4",
+            "round": 0,
+            "mechanism": "mixed_observable_search",
+            "reason": "requires both sign and changed values"
+          }
+        ],
+        "screened_count": 3,
+        "verified_proof_reuses": 0,
+        "stop_reason": null,
+        "trial_seconds": 4.0,
+        "search_seconds": 30.0,
+        "timed_out": 0,
+        "cancelled": 0
+      },
+      "cli_arguments": [
+        "search",
+        "/home/dev/algorithms/ancillaq/benchmarks/v05-holdout/work/yield-fresh-wide-cli/selector_shared_consumer/source.kmx",
+        "--out",
+        "/home/dev/algorithms/ancillaq/benchmarks/v05-holdout/work/yield-fresh-wide-cli/selector_shared_consumer/search",
+        "--clean-inputs",
+        "7,8,9,10,11,12",
+        "--cost",
+        "Q*toffoli",
+        "--rounds",
+        "1",
+        "--beam",
+        "4",
+        "--max-candidates",
+        "12",
+        "--max-operations",
+        "128",
+        "--max-variables",
+        "32",
+        "--max-terms",
+        "65536",
+        "--max-product-terms",
+        "65536"
+      ]
+    },
+    {
+      "name": "selector_dirty_observable",
+      "family": "selector_cross_output_composition",
+      "role": "mixed_opportunity",
+      "status": "no_gain",
+      "source_sha256": "c891758488ebe3d955777d0b5048a5c47f2236f75f622ff2631fbd6d7340761c",
+      "candidate_sha256": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+      "before_cost": 156,
+      "after_cost": 156,
+      "selected_mechanism": "supplied_baseline",
+      "private_bits": [],
+      "independent_native_check": {
+        "scope": "all physical public quantum inputs, all initial classical bits, every HMR/R outcome",
+        "quantum_input_bits": 7,
+        "classical_input_bits": 0,
+        "formal_outcome_bits": 0,
+        "total_cases": 128,
+        "primitive_adapter": "native HMR/R plus exact local outcome/sign forcing",
+        "introduced_bits_initial_values": "also exhaustively arbitrary",
+        "equivalent": true,
+        "status": "exhaustive_equal"
+      },
+      "physical_layout_checked": true,
+      "retained_states": 1,
+      "reported_discovery_yield": {
+        "unique_verified_cheaper_native_designs": 0,
+        "qualification_family_count": 0,
+        "unique_resource_points": 0,
+        "pareto_resource_points": [],
+        "distinct_costs": [],
+        "distinct_nonlinear_function_sets": 0,
+        "designs_outside_nonlinear_classification": 0,
+        "nonlinear_class_scope": "sets of exact paid product/sign functions in public inputs, ignoring clean wire placement, order and repeated uses; bounded to supported unmeasured circuits, 10 active public inputs and 512 operations",
+        "designs_by_qualification": {},
+        "designs": [],
+        "scope": "supplied objective and boundary; native bytes modulo display metadata and fresh private-bit naming; equivalent schedules may remain different designs",
+        "extra_finalists_checked": 0,
+        "max_extra_finalists": 24,
+        "goal": "discoveries",
+        "max_architectures_per_portfolio": 1024,
+        "architecture_trials": []
+      },
+      "search_control": {
+        "fast": true,
+        "screened": [
+          {
+            "parent": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+            "round": 0,
+            "mechanism": "factored_observable_search",
+            "reason": "requires a nonzero sign with all values restored"
+          },
+          {
+            "parent": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+            "round": 0,
+            "mechanism": "joint_boundary_synthesis",
+            "reason": "requires a phase-free preserved-input XOR update"
+          },
+          {
+            "parent": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+            "round": 0,
+            "mechanism": "joint_storage_recomputation",
+            "reason": "no exact product graph to schedule"
+          },
+          {
+            "parent": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+            "round": 0,
+            "mechanism": "algebraic_boundary_synthesis",
+            "reason": "requires a phase-free preserved-input XOR update"
+          },
+          {
+            "parent": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+            "round": 0,
+            "mechanism": "affine_representation_search",
+            "reason": "requires a phase-free preserved-input XOR update"
+          },
+          {
+            "parent": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+            "round": 0,
+            "mechanism": "measurement_debt_lowering",
+            "reason": "no verified product graph to lower"
+          },
+          {
+            "parent": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+            "round": 0,
+            "mechanism": "consumer_functional_decomposition",
+            "reason": "requires a phase-free preserved-input XOR update"
+          },
+          {
+            "parent": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+            "round": 0,
+            "mechanism": "output_basis_search",
+            "reason": "requires a phase-free preserved-input XOR update"
+          },
+          {
+            "parent": "81f65cc949a28054a8779f45b68bec597fd0146af3344f716d69aabd8979a14d",
+            "round": 0,
+            "mechanism": "architecture_portfolio",
+            "reason": "requires a phase-free preserved-input XOR update"
+          }
+        ],
+        "screened_count": 9,
+        "verified_proof_reuses": 0,
+        "stop_reason": null,
+        "trial_seconds": 4.0,
+        "search_seconds": 30.0,
+        "timed_out": 0,
+        "cancelled": 0
+      },
+      "cli_arguments": [
+        "search",
+        "/home/dev/algorithms/ancillaq/benchmarks/v05-holdout/work/yield-fresh-wide-cli/selector_dirty_observable/source.kmx",
+        "--out",
+        "/home/dev/algorithms/ancillaq/benchmarks/v05-holdout/work/yield-fresh-wide-cli/selector_dirty_observable/search",
+        "--clean-inputs",
+        "7,8,9,10,11,12",
+        "--cost",
+        "Q*toffoli",
+        "--rounds",
+        "1",
+        "--beam",
+        "4",
+        "--max-candidates",
+        "12",
+        "--max-operations",
+        "128",
+        "--max-variables",
+        "32",
+        "--max-terms",
+        "65536",
+        "--max-product-terms",
+        "65536"
+      ]
+    },
+    {
+      "name": "alias_multiplicity_canary",
+      "family": "duplicate_materialization_consumer",
+      "role": "deduplication_canary",
+      "status": "verified_improvement",
+      "source_sha256": "63fcea7eee4b17c318e754659920fa05dd9d490a19884f46919d4c97311a6253",
+      "candidate_sha256": "3023ab5d5e012533199f071fe472973b91d0ec6002f9d6df478640e73fb2f7a3",
+      "before_cost": 72,
+      "after_cost": 5,
+      "selected_mechanism": "joint_boundary_synthesis",
+      "private_bits": [],
+      "independent_native_check": {
+        "scope": "all physical public quantum inputs, all initial classical bits, every HMR/R outcome",
+        "quantum_input_bits": 5,
+        "classical_input_bits": 0,
+        "formal_outcome_bits": 0,
+        "total_cases": 32,
+        "primitive_adapter": "native HMR/R plus exact local outcome/sign forcing",
+        "introduced_bits_initial_values": "also exhaustively arbitrary",
+        "equivalent": true,
+        "status": "exhaustive_equal"
+      },
+      "physical_layout_checked": true,
+      "retained_states": 16,
+      "reported_discovery_yield": {
+        "unique_verified_cheaper_native_designs": 13,
+        "qualification_family_count": 1,
+        "unique_resource_points": 4,
+        "pareto_resource_points": [
+          {
+            "Q": 5,
+            "toffoli": 1,
+            "t": 0,
+            "rotations": 0,
+            "instructions": 1,
+            "reaction_depth": 1
+          }
+        ],
+        "distinct_costs": [
+          5.0
+        ],
+        "distinct_nonlinear_function_sets": 1,
+        "designs_outside_nonlinear_classification": 0,
+        "nonlinear_class_scope": "sets of exact paid product/sign functions in public inputs, ignoring clean wire placement, order and repeated uses; bounded to supported unmeasured circuits, 10 active public inputs and 512 operations",
+        "designs_by_qualification": {
+          "removed_materialization_bank": 13
+        },
+        "designs": [
+          {
+            "id": "1e1e647851e7803e1ffc37ff83745ca4b6340a03531845301c003d7c48e24364",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "2e76e721ac06e5acefaaeef4d118d498ec3f94f2b92dbf94e03c908df52203af",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "3023ab5d5e012533199f071fe472973b91d0ec6002f9d6df478640e73fb2f7a3",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "63931e1b99c4ee592a03bd447937f89b5dd3f47f0e8f0b00325987c526e0730c",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "7eac8699906fa123490e63d1960ded8c19a25d6b24465938b492fca83344d23c",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "8fe5c5059ad4888fcbd892f46ead6606aca2d11220eb6194925f89f5361a08f4",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "90e7b3affe6c579c3971101eac0a884612c468668fdbd0d4b59796d3d790fd3d",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "9de7c34b466bdb719824070a19c751ec8fb66a722c8f75e93970754dbc346a97",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "9f3d8108e8c9ad27c51c277149f83fb1bf2f68c10a37d3d3ef62eb7db6a35853",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "a1b8202c5ecd8c729535afa091aebc762c49687e8cf6d6e951697838ddd655bb",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "cf3b465245ad04f8826b85dc59f2660b48c0036ca415e9d5e52dd919dba92652",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "d4aea4652e7fbc773ce23563483b7d1345371c142db1271e4f5c891e169246bf",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          },
+          {
+            "id": "fa9e14c5750e04290fae4dcdb1656a108d51ba118843649461fa7237f57d73ee",
+            "cost": 5.0,
+            "qualifications": [
+              "removed_materialization_bank"
+            ],
+            "nonlinear_function_class": "2ba0f1336bb78cb55f22ff2dae67001e6f8f9aebcb75e791f0c6ac16c6542670"
+          }
+        ],
+        "scope": "supplied objective and boundary; native bytes modulo display metadata and fresh private-bit naming; equivalent schedules may remain different designs",
+        "extra_finalists_checked": 12,
+        "max_extra_finalists": 24,
+        "goal": "discoveries",
+        "max_architectures_per_portfolio": 1024,
+        "architecture_trials": []
+      },
+      "search_control": {
+        "fast": true,
+        "screened": [
+          {
+            "parent": "44c53b126f8e0d28d274327fa1f8afbe7798a25d7f57134088f7392083dacd01",
+            "round": 0,
+            "mechanism": "consumer_functional_decomposition",
+            "reason": "fewer than three supporting inputs"
+          },
+          {
+            "parent": "44c53b126f8e0d28d274327fa1f8afbe7798a25d7f57134088f7392083dacd01",
+            "round": 0,
+            "mechanism": "output_basis_search",
+            "reason": "fewer than two dirty output accumulators"
+          },
+          {
+            "parent": "44c53b126f8e0d28d274327fa1f8afbe7798a25d7f57134088f7392083dacd01",
+            "round": 0,
+            "mechanism": "architecture_portfolio",
+            "reason": "requires two changed outputs for a joint architecture witness"
+          },
+          {
+            "parent": "44c53b126f8e0d28d274327fa1f8afbe7798a25d7f57134088f7392083dacd01",
+            "round": 0,
+            "mechanism": "factored_observable_search",
+            "reason": "requires a nonzero sign with all values restored"
+          },
+          {
+            "parent": "44c53b126f8e0d28d274327fa1f8afbe7798a25d7f57134088f7392083dacd01",
+            "round": 0,
+            "mechanism": "mixed_observable_search",
+            "reason": "requires both sign and changed values"
+          }
+        ],
+        "screened_count": 5,
+        "verified_proof_reuses": 2,
+        "stop_reason": null,
+        "trial_seconds": 4.0,
+        "search_seconds": 30.0,
+        "timed_out": 0,
+        "cancelled": 0
+      },
+      "cli_arguments": [
+        "search",
+        "/home/dev/algorithms/ancillaq/benchmarks/v05-holdout/work/yield-fresh-wide-cli/alias_multiplicity_canary/source.kmx",
+        "--out",
+        "/home/dev/algorithms/ancillaq/benchmarks/v05-holdout/work/yield-fresh-wide-cli/alias_multiplicity_canary/search",
+        "--clean-inputs",
+        "5,6,7,8",
+        "--cost",
+        "Q*toffoli",
+        "--rounds",
+        "1",
+        "--beam",
+        "4",
+        "--max-candidates",
+        "12",
+        "--max-operations",
+        "128",
+        "--max-variables",
+        "32",
+        "--max-terms",
+        "65536",
+        "--max-product-terms",
+        "65536"
+      ]
+    }
+  ],
+  "all_failures_retained": true,
+  "independent_exhaustive_passes": 3,
+  "errors_or_timeouts": 0
+}

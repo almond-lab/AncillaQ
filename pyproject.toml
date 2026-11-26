@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "ancillaq"
+version = "1.0.0"
+description = "Algorithmic co-design, representation discovery, algebraic kill-switches, and ultra-low-latency quantum circuit optimization on Kickmix"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["kickmix==1.0.0", "numpy>=2", "scipy>=1.13", "python-sat>=1.9.dev23"]
+[project.optional-dependencies]
+test = ["pytest>=8"]
+[project.scripts]
+ancillaq = "ancillaq.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

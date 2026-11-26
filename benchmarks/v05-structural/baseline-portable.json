@@ -1,0 +1,1400 @@
+{
+  "manifest": {
+    "label": "v0.4.2",
+    "suite": "frozen",
+    "fixture_binding": {
+      "path": "fixtures.json",
+      "sha256": "e1e62cff96a1a7a01dbe6193176840967dd876ac497da3bff69469de8900be03"
+    },
+    "objective": "Q*toffoli",
+    "budgets": {
+      "rounds": 1,
+      "beam": 4,
+      "max_candidates": 12,
+      "max_operations": 200,
+      "max_variables": 32,
+      "max_terms": 65536,
+      "max_product_terms": 65536
+    },
+    "search_mode": "legacy_registry_with_posthoc_deep_acceptance_filter",
+    "no_custom_constructor": true,
+    "no_supplied_cut_or_replacement": true,
+    "fresh_archive_per_fixture": true,
+    "source_package": "/tmp/ancillaq-v042-installed/ancillaq",
+    "source_code": {
+      "files": {
+        "__init__.py": "d8daf0b8fc5265804d5729e50d9a1b6e5cdeb45341ae1edabb9ac06f307dbbf5",
+        "__main__.py": "57224c899e9a2b143b8a69a2c2724b8b18e12a8f988e6e8620930ff979ff5331",
+        "acceptance.py": "c3fdf22443d066dd50244807c5058b19e94fb91cff7b7bf22374d20f55fdea43",
+        "artifacts.py": "d8f56ca3b645f54fd2256d0726d72a4e6f294044f885bdbaca5cdf53bf3a96f5",
+        "blocks.py": "6d10e59eab00bd31afed519135371a4ce360d875e321be4a04839ee3c0787697",
+        "bundle.py": "887cf68778bb8044bd88b1ff7361f5e0323c4624a88bf11e5a3fb0ab130e2cb8",
+        "callbacks.py": "bc7a94aa801bbb88f04722beb23a5bc7da63a861405fc18ddcd27a6ec70670db",
+        "candidate_search.py": "5cfcd03a7f81e7f81425e4fefc8d5b1239521e105009a991dc298080ad97212f",
+        "circuit_tape.py": "f4accf25d6108dc2004418b6efb5a48121b8574311888fdaa18c7d3f67830d13",
+        "cli.py": "8e005724f3b0ea911eb0cb5bf2117aa76f9c232690a904a48c84b455bc327b49",
+        "component_lab.py": "49336e17d4ce8be6f5c10e0eafbfd520df01d471c79dab2f4a6960dd625ba4cb",
+        "cost.py": "56aa40d278a5146ba8567c1a2e15e751addf3844726dc7b589279d9c29f0c1d9",
+        "declarative.py": "ee9329012564e53acfe86332ad8970844caac1fa279bcb52987243520e41d2ec",
+        "demo.py": "b7ef2818401bd9d1b4809408e2bc334e39aef9bf5173e6a1db5a3a7867530dbd",
+        "discovery.py": "9ae05f1bf84d8e819d4bb8235a38da848f23a57a86f8ff561a6fdbd4186a982b",
+        "domains.py": "3bbfc013ad7875ee7734b856e81b55ba8c8b0ffb2875b0f9da5ef2aa842c45e2",
+        "engine.py": "62e6747e8093711caedf0c84dea87fb83f5d16fba3e21304648434d7e7b66304",
+        "experiment_board.py": "142e5bc3f499409045e980147aead5948b01fd4685baa2d6becb74911b741556",
+        "experiment_cli.py": "837cb837345ab962363e21338880924677c19cb19601506bae0c701aa5e0a547",
+        "experiment_comparisons.py": "77d7924a0952c1d0aa45e68c5871393873274a83019169fe34ac078641aedc77",
+        "experiment_observations.py": "8121eaaca318fe986e1491f50c56ef23b5544a2b3fb40a900d8b64e7a86cae4e",
+        "experiment_policy.py": "768d348f6efc224e5d71f5d3f2cd492b53e9bbc2327a55960f7aaabbee57232b",
+        "experiment_reports.py": "5b8d1fbe4b4bccbfe2c1aaa1cffdf55a32e9f027a831683812fff028dda4bea6",
+        "experiments.py": "a28ca8b52df291b89fff13987719c8a7f2d037b09c4ee291eea2e804cc3d4b9b",
+        "factored.py": "baf6d482f51a8a1d1216c23cbfbafc84e1d10ec0246968ddd07eabf8e4f24cef",
+        "factored_semantic.py": "0fcde83449d918233fb0c51d2e82866cab1bbd71e60a163a6668350b070a30cf",
+        "file_optimizer.py": "e61a527e8a979e4d09feb4d6ca80bf4763751d3e3d46e850584bcc8e645ed87b",
+        "file_profile.py": "730fc9cf207ca1b6e27ffd9bca096fe950a896417d9f4fb13ac5e64b49f6a4ed",
+        "file_workflow.py": "6ac0e7c7699948be049aacfc92d50c509b685f2b236e9290de459690aa205a11",
+        "floors.py": "69bac139117178972bb159f0254a26916f541c50543da5b40b3022699a01e7cf",
+        "frontends.py": "0fcb46fabc26b3fff9a46ff06252096539cc6c38895eda15debc58166815f29d",
+        "inference.py": "639ae5a001c0cf3c5283e0a3f8327239ced9567c736c1857e44f902069f89879",
+        "kickmix.py": "26e104d3d58a2c8f18c4261451ba663d0719bac1f6a6b860abfa3f865410b9c0",
+        "lab.py": "982f6806ac91457d7c54b2b0701627c5bc2833777377ccb46ba5ba378c06c7d1",
+        "lab_program.py": "054c4a045c3bb898c2b0d8387c9ae24fb9f2468d2f3f6e474f65d1eb6d33d033",
+        "lookup.py": "635ff426587ba7ff159d0d1eb64f155649f46e607dc62e5a07008bb946e8cb7e",
+        "memory.py": "80ac287b4041d06fc59ecf3825255a439d1a713aa17c7f6d5a1f6dd2b3e2d057",
+        "model.py": "168b2e3baab4cce4b353f26d286fd1227242031719e64c84988e0ec3cd657e63",
+        "numeric.py": "44e3dc8de973757dc5e89fff95922743d760e8f59fdf1ed20aff87858c03f12e",
+        "numeric_candidates.py": "723c3999074e1818df08e8ddbf020c336cf3ce0b03b5270cf62fd00497feb14f",
+        "numeric_jobs.py": "40c557ed08766fd5b1808da3ea732459f42e08c2b3f8e3090587bd2485ab990a",
+        "numeric_models.py": "48c24833a292fd804d21c708b760d4775cb3d7f9abc2e7cf038df1fce3acef2b",
+        "probability.py": "cb91fde7925824d1db47e74af05f173c1e506d022d09d27c45d36b2311183974",
+        "project.py": "770326b0b7b536b5d04188f16cc407b3c1d4fdcafcc26f52ff1969a9f179abf5",
+        "protocols.py": "ec95195a8639433b89670f5d2cc8810dbae6ffe02241f4ed5e1295940fd68645",
+        "queries.py": "bc52925aacda9439648f62ed7fdf6ea0d36c59419561a5dc55126ee8068b704a",
+        "region_evidence.py": "0253cca7f1130b758230c4d5502af9c63ad406e5236d075bb0a22188e2133eb1",
+        "reports.py": "6652b2df08c7e16ae19a4e61d2095027ee1f4251d9f8f9268ed190659a749ceb",
+        "research.py": "fe98677869015f3ee65a131c4d2335cd5259830ba9c64b93c8115a99c4568907",
+        "research_ladder.py": "be55a1b37932851531269d1cfdb59b0639c04108129a964dd515f3e4b616ef03",
+        "restructure.py": "eefc344bc5034f8ab603a388b2b08a25b6fd4dc8e2d6f5f452ce7aab6001715c",
+        "sandbox.py": "e207fd596c6536c02f58f3f138cd54c9f4028ab1ec3e4d47913d02e80f0c7055",
+        "screening_evidence.py": "4bd944fe62ac6087b0bb53a1346826c4a4738751c384a509607c44601c4e1860",
+        "semantic.py": "6f2a1f7589570a1d7b9973bce547b1cedcc1be811e6cfa8a1968a9bb4f482e50",
+        "store.py": "4c2065b8c97bbc6b8546415dac993de09fc1197ae9c5776008054669839a73d5",
+        "streaming.py": "a1b0ee25124d13d415d7490360dae8e646e306030568152b4b8854ed444621fa",
+        "supervision.py": "ae18e406adaa42a6bbae3a7d83b27ac77bf4a8a79be0482e563cb6f58b6f8e9e",
+        "tensor.py": "6833d1b939cc9d07109d8c6caabd2c3344e7bf1e10f2708d025c3e31b1e9ec17",
+        "trace.py": "f03820931815be5ed6c4a66a7bbe8e263742b14cccb89170f48ae7d54c2f1e3d"
+      },
+      "sha256": "06817b0dc02dd833e2185ec8f8b7204cc57006e8d5b6b059495144c5036bc1dc"
+    },
+    "runner_sha256": "d60a71dcf50b65554e37774b850e7a5b92d12ad0cd71a2e490091870ea2e0c84",
+    "runtime": {
+      "python": "3.14.8 (main, Oct  1 2026, 20:09:47) [GCC 15.3.0]",
+      "platform": "Linux-7.3.0-1003-gcp-x86_64-with-glibc2.44",
+      "kickmix": "1.0.0",
+      "numpy": "2.5.5"
+    },
+    "provenance": "independent-agent generated fixtures frozen before their first search; targeted acceptance, not a blind historical benchmark",
+    "equal_cpu_time_claim": false
+  },
+  "source_binding_verified_unchanged": true,
+  "results": [
+    {
+      "name": "distributed_twolevel",
+      "family": "nested_distributed_products",
+      "source_sha256": "36da7b6c8300539f6ec48a8053f806595011389761b22da6f17b1288c6441134",
+      "discovery_status": "no_gain",
+      "selected_candidate": "36da7b6c8300539f6ec48a8053f806595011389761b22da6f17b1288c6441134",
+      "selected_mechanism": "supplied_baseline",
+      "complete_symbolic_boundary_proof": true,
+      "private_measurement_bits": [],
+      "independent_native_equal": true,
+      "native_check": {
+        "scope": "all_public_inputs",
+        "cases": 64,
+        "phase": "exact native Fraction modulo two",
+        "measurement_coverage": "no measurements"
+      },
+      "before": {
+        "Q": 10,
+        "toffoli": 8,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 12,
+        "accounting": "static_emitted",
+        "reaction_depth": 2
+      },
+      "after": {
+        "Q": 10,
+        "toffoli": 8,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 12,
+        "accounting": "static_emitted",
+        "reaction_depth": 2
+      },
+      "before_cost": 80.0,
+      "after_cost": 80.0,
+      "physical_clean_wires_retired": [],
+      "deep_bank_retirement": false,
+      "discovery_wall_seconds": 0.032927894964814186,
+      "engine_search_seconds": 0.017315712990239263,
+      "native_check_seconds": 0.00293725891970098,
+      "attempt_count": 5,
+      "mechanisms": [
+        {
+          "mechanism": "observable_phase_elimination",
+          "status": "not_constructed",
+          "reason": "nonidentity output outside clean phase reconstruction family",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "direct_consumer_synthesis",
+          "status": "not_constructed",
+          "reason": "output_delta_degree_exceeds_two",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "bilinear_tensor_decomposition",
+          "status": "not_constructed",
+          "reason": "no complete bilinear accumulator contract",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "guided_bilinear_candidate_search",
+          "status": "not_constructed",
+          "reason": "no exact phase-free bilinear boundary",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "measured_lookup_resynthesis",
+          "status": "not_constructed",
+          "reason": "no measurement-based lookup cleanup",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        }
+      ],
+      "receipt": "distributed_twolevel/restructure.json"
+    },
+    {
+      "name": "shared_factor_outputs",
+      "family": "linear_consumer_of_nonlinear_vector",
+      "source_sha256": "dce16e06ebf787067436b72c2bb4dd6bf19fa00f0e3471fea34c193e6484ed7f",
+      "discovery_status": "no_gain",
+      "selected_candidate": "dce16e06ebf787067436b72c2bb4dd6bf19fa00f0e3471fea34c193e6484ed7f",
+      "selected_mechanism": "supplied_baseline",
+      "complete_symbolic_boundary_proof": true,
+      "private_measurement_bits": [],
+      "independent_native_equal": true,
+      "native_check": {
+        "scope": "all_public_inputs",
+        "cases": 64,
+        "phase": "exact native Fraction modulo two",
+        "measurement_coverage": "no measurements"
+      },
+      "before": {
+        "Q": 10,
+        "toffoli": 8,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 10,
+        "accounting": "static_emitted",
+        "reaction_depth": 2
+      },
+      "after": {
+        "Q": 10,
+        "toffoli": 8,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 10,
+        "accounting": "static_emitted",
+        "reaction_depth": 2
+      },
+      "before_cost": 80.0,
+      "after_cost": 80.0,
+      "physical_clean_wires_retired": [],
+      "deep_bank_retirement": false,
+      "discovery_wall_seconds": 0.02226606011390686,
+      "engine_search_seconds": 0.006217434071004391,
+      "native_check_seconds": 0.002530306112021208,
+      "attempt_count": 5,
+      "mechanisms": [
+        {
+          "mechanism": "observable_phase_elimination",
+          "status": "not_constructed",
+          "reason": "nonidentity output outside clean phase reconstruction family",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "direct_consumer_synthesis",
+          "status": "not_constructed",
+          "reason": "output_delta_degree_exceeds_two",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "bilinear_tensor_decomposition",
+          "status": "not_constructed",
+          "reason": "no complete bilinear accumulator contract",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "guided_bilinear_candidate_search",
+          "status": "not_constructed",
+          "reason": "no exact phase-free bilinear boundary",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "measured_lookup_resynthesis",
+          "status": "not_constructed",
+          "reason": "no measurement-based lookup cleanup",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        }
+      ],
+      "receipt": "shared_factor_outputs/restructure.json"
+    },
+    {
+      "name": "mixed_basis_twolevel",
+      "family": "nested_distributed_products",
+      "source_sha256": "734a4137b56aee6af651e0e640951fa7bd6e471bc53549384ed475a4ee80a371",
+      "discovery_status": "no_gain",
+      "selected_candidate": "734a4137b56aee6af651e0e640951fa7bd6e471bc53549384ed475a4ee80a371",
+      "selected_mechanism": "supplied_baseline",
+      "complete_symbolic_boundary_proof": true,
+      "private_measurement_bits": [],
+      "independent_native_equal": true,
+      "native_check": {
+        "scope": "all_public_inputs",
+        "cases": 64,
+        "phase": "exact native Fraction modulo two",
+        "measurement_coverage": "no measurements"
+      },
+      "before": {
+        "Q": 10,
+        "toffoli": 8,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 20,
+        "accounting": "static_emitted",
+        "reaction_depth": 2
+      },
+      "after": {
+        "Q": 10,
+        "toffoli": 8,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 20,
+        "accounting": "static_emitted",
+        "reaction_depth": 2
+      },
+      "before_cost": 80.0,
+      "after_cost": 80.0,
+      "physical_clean_wires_retired": [],
+      "deep_bank_retirement": false,
+      "discovery_wall_seconds": 0.02621411788277328,
+      "engine_search_seconds": 0.007129220990464091,
+      "native_check_seconds": 0.002059641992673278,
+      "attempt_count": 5,
+      "mechanisms": [
+        {
+          "mechanism": "observable_phase_elimination",
+          "status": "not_constructed",
+          "reason": "nonidentity output outside clean phase reconstruction family",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "direct_consumer_synthesis",
+          "status": "not_constructed",
+          "reason": "output_delta_degree_exceeds_two",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "bilinear_tensor_decomposition",
+          "status": "not_constructed",
+          "reason": "no complete bilinear accumulator contract",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "guided_bilinear_candidate_search",
+          "status": "not_constructed",
+          "reason": "no exact phase-free bilinear boundary",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "measured_lookup_resynthesis",
+          "status": "not_constructed",
+          "reason": "no measurement-based lookup cleanup",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        }
+      ],
+      "receipt": "mixed_basis_twolevel/restructure.json"
+    },
+    {
+      "name": "permuted_schedule",
+      "family": "nested_distributed_products",
+      "source_sha256": "c56dcb4f0f062e0f1fac0c1721d60b3bd2c4934c477965afaf3c1e45b98f82fb",
+      "discovery_status": "no_gain",
+      "selected_candidate": "c56dcb4f0f062e0f1fac0c1721d60b3bd2c4934c477965afaf3c1e45b98f82fb",
+      "selected_mechanism": "supplied_baseline",
+      "complete_symbolic_boundary_proof": true,
+      "private_measurement_bits": [],
+      "independent_native_equal": true,
+      "native_check": {
+        "scope": "all_public_inputs",
+        "cases": 64,
+        "phase": "exact native Fraction modulo two",
+        "measurement_coverage": "no measurements"
+      },
+      "before": {
+        "Q": 10,
+        "toffoli": 8,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 12,
+        "accounting": "static_emitted",
+        "reaction_depth": 2
+      },
+      "after": {
+        "Q": 10,
+        "toffoli": 8,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 12,
+        "accounting": "static_emitted",
+        "reaction_depth": 2
+      },
+      "before_cost": 80.0,
+      "after_cost": 80.0,
+      "physical_clean_wires_retired": [],
+      "deep_bank_retirement": false,
+      "discovery_wall_seconds": 0.022579295095056295,
+      "engine_search_seconds": 0.0076609349343925714,
+      "native_check_seconds": 0.0025818299036473036,
+      "attempt_count": 5,
+      "mechanisms": [
+        {
+          "mechanism": "observable_phase_elimination",
+          "status": "not_constructed",
+          "reason": "nonidentity output outside clean phase reconstruction family",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "direct_consumer_synthesis",
+          "status": "not_constructed",
+          "reason": "output_delta_degree_exceeds_two",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "bilinear_tensor_decomposition",
+          "status": "not_constructed",
+          "reason": "no complete bilinear accumulator contract",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "guided_bilinear_candidate_search",
+          "status": "not_constructed",
+          "reason": "no exact phase-free bilinear boundary",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "measured_lookup_resynthesis",
+          "status": "not_constructed",
+          "reason": "no measurement-based lookup cleanup",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        }
+      ],
+      "receipt": "permuted_schedule/restructure.json"
+    },
+    {
+      "name": "parity_product",
+      "family": "nonlinear_consumer_of_encoded_vector",
+      "source_sha256": "f9b13a18d29c7ff633f956535fd7b0f752fd39b462e408e19f9878f613a736d9",
+      "discovery_status": "verified_improvement",
+      "selected_candidate": "6e6395bd1d6133ee9849e0f1da15e631436d708498894935685acccde24b716d",
+      "selected_mechanism": "bilinear_tensor_decomposition",
+      "complete_symbolic_boundary_proof": true,
+      "private_measurement_bits": [],
+      "independent_native_equal": true,
+      "native_check": {
+        "scope": "all_public_inputs",
+        "cases": 32,
+        "phase": "exact native Fraction modulo two",
+        "measurement_coverage": "no measurements"
+      },
+      "before": {
+        "Q": 11,
+        "toffoli": 9,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 21,
+        "accounting": "static_emitted",
+        "reaction_depth": 2
+      },
+      "after": {
+        "Q": 7,
+        "toffoli": 1,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 9,
+        "accounting": "static_emitted",
+        "reaction_depth": 1
+      },
+      "before_cost": 99.0,
+      "after_cost": 7.0,
+      "physical_clean_wires_retired": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "deep_bank_retirement": true,
+      "discovery_wall_seconds": 0.08434713305905461,
+      "engine_search_seconds": 0.05354269198141992,
+      "native_check_seconds": 0.0037094000726938248,
+      "attempt_count": 5,
+      "mechanisms": [
+        {
+          "mechanism": "observable_phase_elimination",
+          "status": "not_constructed",
+          "reason": "nonidentity output outside clean phase reconstruction family",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "direct_consumer_synthesis",
+          "status": "verified",
+          "reason": null,
+          "cost_delta": -55.0,
+          "check_status": "equivalent",
+          "equivalent": true,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "bilinear_tensor_decomposition",
+          "status": "verified",
+          "reason": null,
+          "cost_delta": -92.0,
+          "check_status": "equivalent",
+          "equivalent": true,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "guided_bilinear_candidate_search",
+          "status": "verified",
+          "reason": null,
+          "cost_delta": -79.0,
+          "check_status": "equivalent",
+          "equivalent": true,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": {
+            "schema_version": "1",
+            "kind": "bounded_bilinear_candidate_search",
+            "strategy": "guided",
+            "seed": 123,
+            "tensor_hash": "b0f27eceba3af9fa8bebbd99232d24b2123bee936c9ebee1181f92308495b5b5",
+            "tensor_shape": [
+              2,
+              2,
+              1
+            ],
+            "tensor": {
+              "format": "ancillaq.gf2_bilinear_tensor.v1",
+              "left": [
+                0,
+                1
+              ],
+              "right": [
+                2,
+                3
+              ],
+              "outputs": [
+                "4"
+              ],
+              "output_wires": [
+                4
+              ],
+              "shape": [
+                2,
+                2,
+                1
+              ],
+              "entries": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ]
+              ],
+              "affine": [
+                []
+              ],
+              "model": "GF(2) bilinear algorithms: left-linear times right-linear products; free XOR fanout",
+              "tensor_hash": "b0f27eceba3af9fa8bebbd99232d24b2123bee936c9ebee1181f92308495b5b5"
+            },
+            "bounds": {
+              "kind": "proof",
+              "resource": "bilinear_products",
+              "shape": [
+                2,
+                2,
+                1
+              ],
+              "flattening_ranks": {
+                "left": 1,
+                "right": 1,
+                "output": 1
+              },
+              "value": 1,
+              "model": "GF(2) bilinear algorithms: left-linear times right-linear products; free XOR fanout",
+              "scope": "the supplied fixed-size tensor and declared input bipartition; not a general AND or quantum-cost floor",
+              "tensor_hash": "b0f27eceba3af9fa8bebbd99232d24b2123bee936c9ebee1181f92308495b5b5",
+              "reasoning": "Each rank-one tensor contributes matrix rank at most one in every flattening.",
+              "quadratic": {
+                "kind": "proof",
+                "resource": "quadratic_products",
+                "value": 1,
+                "per_output": [
+                  {
+                    "alternating_rank": 2,
+                    "value": 1,
+                    "inputs": [
+                      0,
+                      1,
+                      2,
+                      3
+                    ]
+                  }
+                ],
+                "aggregation": "maximum, not sum; products may be shared",
+                "model": "quadratic forms over GF(2), expressed as sums of products of affine linear forms",
+                "scope": "supplied fixed-size scalar output forms; no reversible-cleanup or measurement cost claim",
+                "contract_hash": "fcb295c11757f15ffa98996fdd128d09dbd4276a50728913c40723f9a0730c5f"
+              },
+              "substitution_bound": {
+                "kind": "proof",
+                "value": 1,
+                "per_mode": {
+                  "left": {
+                    "status": "proved",
+                    "slice_space_dimension": 1,
+                    "minimum_nonzero_rank": 1,
+                    "observed_minimum_rank": 1,
+                    "combinations_checked": 1,
+                    "total_nonzero_combinations": 1,
+                    "value": 1,
+                    "reason": "nonzero slice of rank one matches the universal minrank lower bound"
+                  },
+                  "right": {
+                    "status": "proved",
+                    "slice_space_dimension": 1,
+                    "minimum_nonzero_rank": 1,
+                    "observed_minimum_rank": 1,
+                    "combinations_checked": 1,
+                    "total_nonzero_combinations": 1,
+                    "value": 1,
+                    "reason": "nonzero slice of rank one matches the universal minrank lower bound"
+                  },
+                  "output": {
+                    "status": "proved",
+                    "slice_space_dimension": 1,
+                    "minimum_nonzero_rank": 1,
+                    "observed_minimum_rank": 1,
+                    "combinations_checked": 1,
+                    "total_nonzero_combinations": 1,
+                    "value": 1,
+                    "reason": "nonzero slice of rank one matches the universal minrank lower bound"
+                  }
+                },
+                "model": "GF(2) bilinear algorithms: left-linear times right-linear products; free XOR fanout",
+                "scope": "the supplied fixed-size tensor and declared input bipartition; not a general AND or quantum-cost floor",
+                "formula": "slice_space_dimension - 1 + minimum_nonzero_slice_rank",
+                "reasoning": "Annihilate d-1 independent factors in a rank-r decomposition; a nonzero residual slice has matrix rank at most r-d+1.",
+                "limits": {
+                  "max_combinations": 4095,
+                  "timeout": 1.0
+                },
+                "combinations_checked": 3
+              }
+            },
+            "family": {
+              "products": 4,
+              "atoms": 9,
+              "distinct_specifications": 126,
+              "identity": "unordered set of four distinct rank-one products; no repeated factors or ordering duplicates"
+            },
+            "selection": "exact_residual_meet_in_middle",
+            "counts": {
+              "candidate_budget": 1024,
+              "unique_complete_specifications_screened": 9,
+              "exact_coefficient_survivors": 9,
+              "partial_search": {
+                "pair_records": 36,
+                "matching_pair_visits": 41,
+                "complete_family_exhausted": true
+              },
+              "specifications_materialized": 9,
+              "unique_native_artifacts": 9,
+              "materialized_program_duplicates": 0,
+              "native_candidates_checked": 4,
+              "native_input_shots": 128,
+              "final_exact_proofs": 4
+            },
+            "timings_seconds": {
+              "analysis": 0.0005084921140223742,
+              "proposal": 0.0001781920436769724,
+              "combination_unranking": 0.000238081905990839,
+              "coefficient_screen": 5.30988909304142e-05,
+              "materialization": 0.009794822195544839,
+              "native_replay": 0.0007328980136662722,
+              "final_exact_proof": 0.010266245109960437,
+              "total": 0.023293562000617385
+            },
+            "baseline": {
+              "resources": {
+                "Q": 5,
+                "toffoli": 4,
+                "t": 0,
+                "rotations": 0,
+                "instructions": 4,
+                "accounting": "static_emitted",
+                "reaction_depth": 1
+              },
+              "cost": 20,
+              "native": "CCX q0 q2 q4\nCCX q0 q3 q4\nCCX q1 q2 q4\nCCX q1 q3 q4"
+            },
+            "native_validation": {
+              "status": "verified",
+              "distinct_candidates": 4,
+              "shots": 128,
+              "input_assignments_per_candidate": 32,
+              "quantum_width": 7,
+              "public_input_wires": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "clean_helper_inputs": [
+                5,
+                6
+              ],
+              "method": "one native kickmix selector batch; all public and dirty-output assignments; exact sign and helper restoration",
+              "baseline_native_shots": 32,
+              "checks": [
+                {
+                  "candidate_index": 2,
+                  "passed": true
+                },
+                {
+                  "candidate_index": 20,
+                  "passed": true
+                },
+                {
+                  "candidate_index": 29,
+                  "passed": true
+                },
+                {
+                  "candidate_index": 38,
+                  "passed": true
+                }
+              ]
+            },
+            "best": {
+              "candidate_index": 2,
+              "specification": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "decomposition": [
+                {
+                  "left_mask": 1,
+                  "right_mask": 1,
+                  "output_mask": 1
+                },
+                {
+                  "left_mask": 1,
+                  "right_mask": 2,
+                  "output_mask": 1
+                },
+                {
+                  "left_mask": 2,
+                  "right_mask": 1,
+                  "output_mask": 1
+                },
+                {
+                  "left_mask": 2,
+                  "right_mask": 2,
+                  "output_mask": 1
+                }
+              ],
+              "artifact_sha256": "62cde7ea27f67ecd8772817373ae2f604c05af93972a1b5ee07fb158a7078652",
+              "native_text": "CCX q0 q2 q4\nCCX q0 q3 q4\nCCX q1 q2 q4\nCCX q1 q3 q4",
+              "resources": {
+                "Q": 5,
+                "toffoli": 4,
+                "t": 0,
+                "rotations": 0,
+                "instructions": 4,
+                "accounting": "static_emitted",
+                "reaction_depth": 1
+              },
+              "cost": 20,
+              "exact_verification": {
+                "status": "equivalent",
+                "equivalent": true,
+                "differing_wires": [],
+                "differing_classical_bits": [],
+                "phase_equal": true,
+                "inputs": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "classical_inputs": [],
+                "measurement_variables": [],
+                "clean_input_assumptions": [
+                  5,
+                  6
+                ],
+                "evidence": "canonical_boolean_anf_equality_with_exact_sign_phase",
+                "semantic_scope": "native_outcome_parametric_basis_trajectories",
+                "assumptions": "explicit zero boundary wires: [5, 6]; all other boundary values arbitrary"
+              }
+            },
+            "verified_candidates": [
+              {
+                "candidate_index": 2,
+                "specification": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "decomposition": [
+                  {
+                    "left_mask": 1,
+                    "right_mask": 1,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 1,
+                    "right_mask": 2,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 2,
+                    "right_mask": 1,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 2,
+                    "right_mask": 2,
+                    "output_mask": 1
+                  }
+                ],
+                "artifact_sha256": "62cde7ea27f67ecd8772817373ae2f604c05af93972a1b5ee07fb158a7078652",
+                "native_text": "CCX q0 q2 q4\nCCX q0 q3 q4\nCCX q1 q2 q4\nCCX q1 q3 q4",
+                "resources": {
+                  "Q": 5,
+                  "toffoli": 4,
+                  "t": 0,
+                  "rotations": 0,
+                  "instructions": 4,
+                  "accounting": "static_emitted",
+                  "reaction_depth": 1
+                },
+                "cost": 20,
+                "exact_verification": {
+                  "status": "equivalent",
+                  "equivalent": true,
+                  "differing_wires": [],
+                  "differing_classical_bits": [],
+                  "phase_equal": true,
+                  "inputs": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ],
+                  "classical_inputs": [],
+                  "measurement_variables": [],
+                  "clean_input_assumptions": [
+                    5,
+                    6
+                  ],
+                  "evidence": "canonical_boolean_anf_equality_with_exact_sign_phase",
+                  "semantic_scope": "native_outcome_parametric_basis_trajectories",
+                  "assumptions": "explicit zero boundary wires: [5, 6]; all other boundary values arbitrary"
+                }
+              },
+              {
+                "candidate_index": 20,
+                "specification": [
+                  0,
+                  2,
+                  4,
+                  6
+                ],
+                "decomposition": [
+                  {
+                    "left_mask": 1,
+                    "right_mask": 1,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 1,
+                    "right_mask": 3,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 2,
+                    "right_mask": 2,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 3,
+                    "right_mask": 1,
+                    "output_mask": 1
+                  }
+                ],
+                "artifact_sha256": "57d303631bfdb95e56348dd8d3be9ead11f10d6b818a09d25b767811f0350ea2",
+                "native_text": "CCX q0 q2 q4\nCX q2 q6\nCX q3 q6\nCCX q0 q6 q4\nCX q3 q6\nCX q2 q6\nCCX q1 q3 q4\nCX q0 q5\nCX q1 q5\nCCX q5 q2 q4\nCX q1 q5\nCX q0 q5",
+                "resources": {
+                  "Q": 7,
+                  "toffoli": 4,
+                  "t": 0,
+                  "rotations": 0,
+                  "instructions": 12,
+                  "accounting": "static_emitted",
+                  "reaction_depth": 1
+                },
+                "cost": 28,
+                "exact_verification": {
+                  "status": "equivalent",
+                  "equivalent": true,
+                  "differing_wires": [],
+                  "differing_classical_bits": [],
+                  "phase_equal": true,
+                  "inputs": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "classical_inputs": [],
+                  "measurement_variables": [],
+                  "clean_input_assumptions": [
+                    5,
+                    6
+                  ],
+                  "evidence": "canonical_boolean_anf_equality_with_exact_sign_phase",
+                  "semantic_scope": "native_outcome_parametric_basis_trajectories",
+                  "assumptions": "explicit zero boundary wires: [5, 6]; all other boundary values arbitrary"
+                }
+              },
+              {
+                "candidate_index": 29,
+                "specification": [
+                  1,
+                  3,
+                  5,
+                  6
+                ],
+                "decomposition": [
+                  {
+                    "left_mask": 1,
+                    "right_mask": 2,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 2,
+                    "right_mask": 1,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 2,
+                    "right_mask": 3,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 3,
+                    "right_mask": 1,
+                    "output_mask": 1
+                  }
+                ],
+                "artifact_sha256": "2a16cf7aa9e623936b332993823703f2fe21a69be420a9aad17d855b103fb0d2",
+                "native_text": "CCX q0 q3 q4\nCCX q1 q2 q4\nCX q2 q6\nCX q3 q6\nCCX q1 q6 q4\nCX q3 q6\nCX q2 q6\nCX q0 q5\nCX q1 q5\nCCX q5 q2 q4\nCX q1 q5\nCX q0 q5",
+                "resources": {
+                  "Q": 7,
+                  "toffoli": 4,
+                  "t": 0,
+                  "rotations": 0,
+                  "instructions": 12,
+                  "accounting": "static_emitted",
+                  "reaction_depth": 1
+                },
+                "cost": 28,
+                "exact_verification": {
+                  "status": "equivalent",
+                  "equivalent": true,
+                  "differing_wires": [],
+                  "differing_classical_bits": [],
+                  "phase_equal": true,
+                  "inputs": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "classical_inputs": [],
+                  "measurement_variables": [],
+                  "clean_input_assumptions": [
+                    5,
+                    6
+                  ],
+                  "evidence": "canonical_boolean_anf_equality_with_exact_sign_phase",
+                  "semantic_scope": "native_outcome_parametric_basis_trajectories",
+                  "assumptions": "explicit zero boundary wires: [5, 6]; all other boundary values arbitrary"
+                }
+              },
+              {
+                "candidate_index": 38,
+                "specification": [
+                  1,
+                  2,
+                  3,
+                  7
+                ],
+                "decomposition": [
+                  {
+                    "left_mask": 1,
+                    "right_mask": 2,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 1,
+                    "right_mask": 3,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 2,
+                    "right_mask": 1,
+                    "output_mask": 1
+                  },
+                  {
+                    "left_mask": 3,
+                    "right_mask": 2,
+                    "output_mask": 1
+                  }
+                ],
+                "artifact_sha256": "b1c63b100050e870879a499a2fdbb06b9aa9943af4859b1bd4318647c7d77db9",
+                "native_text": "CCX q0 q3 q4\nCX q2 q6\nCX q3 q6\nCCX q0 q6 q4\nCX q3 q6\nCX q2 q6\nCCX q1 q2 q4\nCX q0 q5\nCX q1 q5\nCCX q5 q3 q4\nCX q1 q5\nCX q0 q5",
+                "resources": {
+                  "Q": 7,
+                  "toffoli": 4,
+                  "t": 0,
+                  "rotations": 0,
+                  "instructions": 12,
+                  "accounting": "static_emitted",
+                  "reaction_depth": 1
+                },
+                "cost": 28,
+                "exact_verification": {
+                  "status": "equivalent",
+                  "equivalent": true,
+                  "differing_wires": [],
+                  "differing_classical_bits": [],
+                  "phase_equal": true,
+                  "inputs": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "classical_inputs": [],
+                  "measurement_variables": [],
+                  "clean_input_assumptions": [
+                    5,
+                    6
+                  ],
+                  "evidence": "canonical_boolean_anf_equality_with_exact_sign_phase",
+                  "semantic_scope": "native_outcome_parametric_basis_trajectories",
+                  "assumptions": "explicit zero boundary wires: [5, 6]; all other boundary values arbitrary"
+                }
+              }
+            ],
+            "accepted_gain": 0,
+            "objective": {
+              "expression": "Q*toffoli",
+              "accounting": "emitted native circuit; two clean helper wires priced when used"
+            },
+            "limits": {
+              "batch_size": 65536,
+              "materialization_limit": 16,
+              "native_limit": 4
+            },
+            "interpretation": "restricted algebraic solver experiment; guided precision is not an unbiased success probability; equal candidate caps do not imply equal computation",
+            "forced_measurement_events": 0,
+            "native_scope": "every public/dirty output assignment and zero declared helpers; complete outputs and exact sign; not a host-task certificate"
+          }
+        },
+        {
+          "mechanism": "measured_lookup_resynthesis",
+          "status": "not_constructed",
+          "reason": "no measurement-based lookup cleanup",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        }
+      ],
+      "receipt": "parity_product/restructure.json"
+    },
+    {
+      "name": "duplicated_reencoding",
+      "family": "nonlinear_consumer_of_encoded_vector",
+      "source_sha256": "09080673a3ed510aabd99450e269f0ba4702e2900136bfa5701066f01dd1af90",
+      "discovery_status": "no_gain",
+      "selected_candidate": "09080673a3ed510aabd99450e269f0ba4702e2900136bfa5701066f01dd1af90",
+      "selected_mechanism": "supplied_baseline",
+      "complete_symbolic_boundary_proof": true,
+      "private_measurement_bits": [],
+      "independent_native_equal": true,
+      "native_check": {
+        "scope": "all_public_inputs",
+        "cases": 32,
+        "phase": "exact native Fraction modulo two",
+        "measurement_coverage": "no measurements"
+      },
+      "before": {
+        "Q": 9,
+        "toffoli": 5,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 11,
+        "accounting": "static_emitted",
+        "reaction_depth": 3
+      },
+      "after": {
+        "Q": 9,
+        "toffoli": 5,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 11,
+        "accounting": "static_emitted",
+        "reaction_depth": 3
+      },
+      "before_cost": 45.0,
+      "after_cost": 45.0,
+      "physical_clean_wires_retired": [],
+      "deep_bank_retirement": false,
+      "discovery_wall_seconds": 0.03500263509340584,
+      "engine_search_seconds": 0.015243896981701255,
+      "native_check_seconds": 0.0017488421872258186,
+      "attempt_count": 5,
+      "mechanisms": [
+        {
+          "mechanism": "observable_phase_elimination",
+          "status": "not_constructed",
+          "reason": "nonidentity output outside clean phase reconstruction family",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "direct_consumer_synthesis",
+          "status": "not_constructed",
+          "reason": "output_delta_degree_exceeds_two",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "bilinear_tensor_decomposition",
+          "status": "not_constructed",
+          "reason": "no complete bilinear accumulator contract",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "guided_bilinear_candidate_search",
+          "status": "not_constructed",
+          "reason": "no exact phase-free bilinear boundary",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "measured_lookup_resynthesis",
+          "status": "not_constructed",
+          "reason": "no measurement-based lookup cleanup",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        }
+      ],
+      "receipt": "duplicated_reencoding/restructure.json"
+    },
+    {
+      "name": "high_support_bound",
+      "family": "out_of_default_truth_budget",
+      "source_sha256": "5513a72ef65ee3cb4e6b558d217ba1136a49938b36439dc09402cd8850e89e34",
+      "discovery_status": "no_gain",
+      "selected_candidate": "5513a72ef65ee3cb4e6b558d217ba1136a49938b36439dc09402cd8850e89e34",
+      "selected_mechanism": "supplied_baseline",
+      "complete_symbolic_boundary_proof": true,
+      "private_measurement_bits": [],
+      "independent_native_equal": true,
+      "native_check": {
+        "scope": "all_public_inputs",
+        "cases": 2048,
+        "phase": "exact native Fraction modulo two",
+        "measurement_coverage": "no measurements"
+      },
+      "before": {
+        "Q": 19,
+        "toffoli": 17,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 17,
+        "accounting": "static_emitted",
+        "reaction_depth": 9
+      },
+      "after": {
+        "Q": 19,
+        "toffoli": 17,
+        "t": 0,
+        "rotations": 0,
+        "instructions": 17,
+        "accounting": "static_emitted",
+        "reaction_depth": 9
+      },
+      "before_cost": 323.0,
+      "after_cost": 323.0,
+      "physical_clean_wires_retired": [],
+      "deep_bank_retirement": false,
+      "discovery_wall_seconds": 0.052815043833106756,
+      "engine_search_seconds": 0.01601980486884713,
+      "native_check_seconds": 0.07246772502548993,
+      "attempt_count": 5,
+      "mechanisms": [
+        {
+          "mechanism": "observable_phase_elimination",
+          "status": "not_constructed",
+          "reason": "nonidentity output outside clean phase reconstruction family",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "direct_consumer_synthesis",
+          "status": "not_constructed",
+          "reason": "output_delta_degree_exceeds_two",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "bilinear_tensor_decomposition",
+          "status": "not_constructed",
+          "reason": "no complete bilinear accumulator contract",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "guided_bilinear_candidate_search",
+          "status": "not_constructed",
+          "reason": "no exact phase-free bilinear boundary",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        },
+        {
+          "mechanism": "measured_lookup_resynthesis",
+          "status": "not_constructed",
+          "reason": "no measurement-based lookup cleanup",
+          "cost_delta": null,
+          "check_status": null,
+          "equivalent": null,
+          "structural_witness": null,
+          "exact_search": null,
+          "bounded_search": null
+        }
+      ],
+      "receipt": "high_support_bound/restructure.json"
+    }
+  ],
+  "deep_bank_retirements": 1,
+  "bounded_or_no_deep_gain": 6,
+  "independent_native_checks_passed": 7,
+  "discovery_wall_seconds": 0.27615218004211783,
+  "engine_search_seconds": 0.12312969681806862,
+  "native_check_seconds": 0.08803500421345234,
+  "total_wall_seconds": 0.40780571196228266
+}
