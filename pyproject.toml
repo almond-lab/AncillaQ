@@ -7,7 +7,13 @@ version = "1.0.0"
 description = "Algorithmic co-design, representation discovery, algebraic kill-switches, and ultra-low-latency quantum circuit optimization on Kickmix"
 readme = "README.md"
 requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
 dependencies = ["kickmix==1.0.0", "numpy>=2", "scipy>=1.13", "python-sat>=1.9.dev23"]
+
+[project.urls]
+Homepage = "https://almond.org"
+Documentation = "https://almond.org/writing/announcing-ancillaq"
+Repository = "https://github.com/almond-lab/AncillaQ"
 [project.optional-dependencies]
 test = ["pytest>=8"]
 [project.scripts]

@@ -4,6 +4,8 @@
 
 *(Formerly **Strata** — renamed to **AncillaQ** with the v1.0.0 release.)*
 
+Developed by **[Almond Quantum](https://almond.org)** · [Announcement & Benchmarks](https://almond.org/writing/announcing-ancillaq) · [Design Patterns Part 1](https://almond.org/writing/quantum-circuit-design-patterns-1) · [Part 2](https://almond.org/writing/quantum-circuit-design-patterns-2)
+
 AncillaQ helps researchers and autonomous agents discover structural quantum-circuit optimizations across the **classical-quantum boundary**, rule out dead ends in seconds with exact mathematical kill-switches, and screen thousands of candidate rewrites per second in a compiled C++20 / OpenMP memory-mapped workspace.
 
 ## Start in 5 Minutes (`AncillaQ v1.0.0`)
@@ -274,5 +276,6 @@ siblings remain. Private circuits, source snapshots, competition arrays and
 credentials do not belong in this repository. AncillaQ contains no automatic
 competition submission command.
 
-This repository is private. No open-source license has been granted; dependencies
-retain their own licenses.
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). Developed by [Almond Quantum](https://almond.org); third-party dependencies retain their own licenses.
